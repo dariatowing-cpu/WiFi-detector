@@ -1,1 +1,61 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESP32 Wi-Fi Motion Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Wi-Fi Motion Detector</h1>
+    <span id="mode">DEMO</span>
+  </header>
+
+  <section class="status">
+    <div id="symbol">✓</div>
+    <h2 id="motion">NO MOVEMENT</h2>
+    <p id="note">Simulated sensor status</p>
+  </section>
+
+  <div class="cards">
+    <section>
+      <small>ESP32 connection</small>
+      <strong id="connection">Not connected</strong>
+    </section>
+    <section>
+      <small>Activity level</small>
+      <strong id="activity">Low</strong>
+    </section>
+  </div>
+
+  <section>
+    <h3>Signal activity</h3>
+    <canvas id="chart" width="640" height="240"></canvas>
+    <p id="detail">Demo values, not real Wi-Fi measurements.</p>
+  </section>
+
+  <button id="simulate">Simulate movement</button>
+  <button id="reset">Reset</button>
+
+  <section>
+    <h3>ESP32 data connection</h3>
+    <label>
+      ESP32 endpoint URL
+      <input id="endpoint" type="url"
+        placeholder="http://192.168.1.50/status">
+    </label>
+    <button id="connect">Connect to ESP32</button>
+    <p id="endpointStatus">No endpoint configured.</p>
+  </section>
+
+  <footer>
+    Experimental demonstration only.
+    Not a child safety monitor.
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
