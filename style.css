@@ -1,1 +1,119 @@
 
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101827;
+  color: #eef3fa;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+main {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+#mode {
+  background: #334155;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+}
+
+section {
+  background: #1d293b;
+  padding: 20px;
+  border-radius: 16px;
+  margin: 16px 0;
+}
+
+.status {
+  text-align: center;
+  padding: 34px 16px;
+  background: #173c30;
+}
+
+.status.alarm {
+  background: #72272b;
+}
+
+#symbol {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin: 8px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.cards section {
+  margin: 0;
+}
+
+small, strong {
+  display: block;
+}
+
+small {
+  color: #acbdd0;
+  margin-bottom: 8px;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  background: #101827;
+  border-radius: 10px;
+}
+
+button {
+  padding: 13px 18px;
+  margin: 6px 6px 6px 0;
+  border: 0;
+  border-radius: 10px;
+  background: #4d9dff;
+  color: #07111e;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#reset {
+  background: #aab8ca;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #70839c;
+  background: #101827;
+  color: white;
+}
+
+footer, #detail, #endpointStatus {
+  font-size: 0.85rem;
+  color: #b8c7d8;
+}
+
